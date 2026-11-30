@@ -1,0 +1,14 @@
+{
+  "parent": "sophisticatedstorage:chest",
+  "textures": {
+    "single": {
+      "base": "tfc:entity/chest/normal/rosewood"
+    },
+    "left": {
+      "base": "tfc:entity/chest/normal_left/rosewood"
+    },
+    "right": {
+      "base": "tfc:entity/chest/normal_right/rosewood"
+    }
+  }
+}

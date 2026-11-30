@@ -1,0 +1,14 @@
+{
+  "parent": "sophisticatedstorage:chest",
+  "textures": {
+    "single": {
+      "base": "tfc:entity/chest/normal/willow"
+    },
+    "left": {
+      "base": "tfc:entity/chest/normal_left/willow"
+    },
+    "right": {
+      "base": "tfc:entity/chest/normal_right/willow"
+    }
+  }
+}

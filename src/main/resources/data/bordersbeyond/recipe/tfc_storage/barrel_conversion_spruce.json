@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tfc:wood/barrel/spruce"
+    },
+    {
+      "item": "minecraft:lever"
+    }
+  ],
+  "result": {
+    "id": "sophisticatedstorage:barrel",
+    "count": 1,
+    "components": {
+      "sophisticatedstorage:wood_type": "tfc:spruce"
+    }
+  }
+}

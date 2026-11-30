@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SPS",
+    "PLP",
+    "SPS"
+  ],
+  "key": {
+    "P": {
+      "item": "tfc:wood/planks/maple"
+    },
+    "S": {
+      "item": "tfc:wood/planks/maple_slab"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    }
+  },
+  "result": {
+    "id": "sophisticatedstorage:limited_barrel_4",
+    "count": 1,
+    "components": {
+      "sophisticatedstorage:wood_type": "tfc:maple"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/acacia"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/acacia"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/acacia"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/ash"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/ash"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/ash"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/aspen"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/aspen"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/aspen"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/birch"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/birch"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/birch"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/blackwood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/blackwood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/blackwood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/chestnut"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/chestnut"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/chestnut"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/douglas_fir"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/douglas_fir"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/douglas_fir"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/hickory"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/hickory"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/hickory"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/kapok"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/kapok"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/kapok"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/mangrove"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/mangrove"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/mangrove"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/maple"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/maple"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/maple"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/oak"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/oak"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/oak"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/palm"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/palm"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/palm"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/pine"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/pine"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/pine"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/rosewood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/rosewood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/rosewood"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/sequoia"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/sequoia"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/sequoia"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/spruce"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/spruce"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/spruce"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/sycamore"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/sycamore"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/sycamore"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/white_cedar"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/white_cedar"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/white_cedar"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal/willow"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_left/willow"
+    },
+    {
+      "type": "single",
+      "resource": "tfc:entity/chest/normal_right/willow"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "PLP",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "item": "tfc:wood/planks/chestnut"
+    },
+    "S": {
+      "item": "tfc:wood/planks/chestnut_slab"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    }
+  },
+  "result": {
+    "id": "sophisticatedstorage:barrel",
+    "count": 1,
+    "components": {
+      "sophisticatedstorage:wood_type": "tfc:chestnut"
+    }
+  }
+}

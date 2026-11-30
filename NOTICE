@@ -1,0 +1,22 @@
+Borders Beyond — TFC Storage Compat 1.1.3
+Copyright (c) 2026 Cylense
+Original addon code and artwork are licensed under EUPL-1.2. See LICENSE.
+
+Sophisticated Storage and Sophisticated Core — P3pp3rF1y and contributors
+https://github.com/P3pp3rF1y/SophisticatedStorage
+https://github.com/P3pp3rF1y/SophisticatedCore
+These mods are separately installed. Sophisticated Storage uses All Rights
+Reserved terms. Client-side Mixins extend its barrel model loader and resolve
+chest materials at runtime. This addon ships no Sophisticated Storage or
+Sophisticated Core JAR, Sophisticated Storage model files, or upstream textures.
+This notice grants no rights in separately installed dependencies.
+
+TerraFirmaCraft — TerraFirmaCraft contributors
+https://github.com/TerraFirmaCraft/TerraFirmaCraft
+Chest sprites are resolved at runtime from the installed wood mods. The barrel
+art is drawn by generate-barrel-art.ps1 from average species color swatches.
+Plank and chest sprite files from the wood mods are not redistributed.
+
+Just Enough Items — mezz and contributors
+https://github.com/mezz/JustEnoughItems
+External build dependency and optional runtime integration.

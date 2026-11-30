@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tfc:wood/chest/white_cedar"
+    },
+    {
+      "item": "minecraft:lever"
+    }
+  ],
+  "result": {
+    "id": "sophisticatedstorage:chest",
+    "count": 1,
+    "components": {
+      "sophisticatedstorage:wood_type": "tfc:white_cedar"
+    }
+  }
+}

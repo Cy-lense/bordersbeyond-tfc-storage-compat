@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "PLP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "tfc:wood/planks/rosewood"
+    },
+    "S": {
+      "item": "tfc:wood/planks/rosewood_slab"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    }
+  },
+  "result": {
+    "id": "sophisticatedstorage:limited_barrel_1",
+    "count": 1,
+    "components": {
+      "sophisticatedstorage:wood_type": "tfc:rosewood"
+    }
+  }
+}

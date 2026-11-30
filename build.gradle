@@ -1,0 +1,19 @@
+plugins { id 'net.neoforged.moddev' version '2.0.107' }
+version = "1.1.3"
+group = 'com.bordersbeyond'
+base { archivesName = 'bordersbeyond-tfc-storage-compat' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.367' }
+repositories { mavenCentral() }
+def modsPath = providers.environmentVariable("BB_STORAGE_MODS_DIR").orElse("G:/Program Files/curseforge/Instances/Borders Beyond/mods")
+def storageMods = layout.dir(modsPath.map { file(it) }).get()
+dependencies {
+    compileOnly files(storageMods.file("sophisticatedcore-1.21.1-1.5.39.2489.jar"))
+    compileOnly files(storageMods.file("sophisticatedstorage-1.21.1-1.6.20.2239.jar"))
+    compileOnly files(storageMods.file("jei-1.21.1-neoforge-19.64.0.455.jar"))
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+tasks.named("jar") {
+    from("LICENSE", "NOTICE") { into("META-INF") }
+}

@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="EUPL-1.2"
+[[mods]]
+modId="bordersbeyond_tfc_storage"
+version="1.1.3"
+displayName="Borders Beyond - TFC Storage Compat"
+description="TerraFirmaCraft wood compatibility for Sophisticated Storage chests and barrels, including tiers, limited barrels and dyed barrel models."
+[[mixins]]
+config="bordersbeyond_tfc_storage.mixins.json"
+[[dependencies.bordersbeyond_tfc_storage]]
+modId="sophisticatedstorage"
+type="required"
+versionRange="[1.6.20,1.6.21)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.bordersbeyond_tfc_storage]]
+modId="tfc"
+type="required"
+versionRange="[4.2.16,4.3)"
+ordering="AFTER"
+side="BOTH"

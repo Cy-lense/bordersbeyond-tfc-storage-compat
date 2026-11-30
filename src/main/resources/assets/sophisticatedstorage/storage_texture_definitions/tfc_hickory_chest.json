@@ -1,0 +1,14 @@
+{
+  "parent": "sophisticatedstorage:chest",
+  "textures": {
+    "single": {
+      "base": "tfc:entity/chest/normal/hickory"
+    },
+    "left": {
+      "base": "tfc:entity/chest/normal_left/hickory"
+    },
+    "right": {
+      "base": "tfc:entity/chest/normal_right/hickory"
+    }
+  }
+}
